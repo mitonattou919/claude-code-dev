@@ -1,0 +1,16 @@
+{
+  "name": "claude-code-dev",
+  "dockerComposeFile": "./docker-compose.yml",
+  "service": "code",
+  "runServices": ["code", "proxy"],
+  "workspaceFolder": "/workspace",
+  "remoteUser": "ccode",
+  "shutdownAction": "stopCompose",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "anthropic.claude-code"
+      ]
+    }
+  }
+}
